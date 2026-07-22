@@ -1,0 +1,9 @@
+/home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/ServoControlSim.dir
+/home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/edit_cache.dir
+/home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/rebuild_cache.dir
+/home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/list_install_components.dir
+/home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install.dir
+/home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install/local.dir
+/home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install/strip.dir
+/home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/ServoControlSim_autogen_timestamp_deps.dir
+/home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/ServoControlSim_autogen.dir

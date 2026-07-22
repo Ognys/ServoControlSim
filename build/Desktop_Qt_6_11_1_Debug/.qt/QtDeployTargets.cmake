@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_ServoControlSim_FILE /home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/ServoControlSim)
+set(__QT_DEPLOY_TARGET_ServoControlSim_TYPE EXECUTABLE)
