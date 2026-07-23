@@ -18,12 +18,14 @@ class MainWindow : public QMainWindow
 public:
     explicit MainWindow(QWidget *parent = nullptr);
     ~MainWindow() override;
-    void simulationStep();
+
 
 private:
     Ui::MainWindow *ui;
     servodrive sd;
     QTimer *simulationTimer;
+
+    void simulationStep();
 
 private slots:
     void on_btnRandomCurrent_clicked();
@@ -31,5 +33,12 @@ private slots:
 
     void on_btnRandomTarget_clicked();
     void on_targetPosition_textChanged();
+
+    void on_start_clicked();
+
+    void on_input_maxAllowableCurrent_textChanged();
+    void on_input_torqueConstant_textChanged();
+    void on_input_viscousFriction_textChanged();
+    void on_input_maxSpeed_textChanged();
 };
 #endif // MAINWINDOW_H

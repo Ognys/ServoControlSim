@@ -13,12 +13,21 @@ MainWindow::MainWindow(QWidget *parent)
 {
     ui->setupUi(this);
 
+    simulationTimer = new QTimer(this);
+
+    QObject::connect(simulationTimer,
+                     &QTimer::timeout,
+                     this,
+                     &MainWindow::simulationStep);
+
 }
 
 MainWindow::~MainWindow()
 {
     delete ui;
 }
+
+
 
 void MainWindow::on_btnRandomCurrent_clicked() {
     std::random_device rd;
@@ -45,4 +54,34 @@ void MainWindow::on_currentPosition_textChanged() {
 void MainWindow::on_targetPosition_textChanged() {
     sd.targetAngle = ui->targetPosition->text().toDouble();
     ui->driveView->setAngle_2(ui->targetPosition->text().toDouble());
+}
+
+void MainWindow::on_start_clicked() {
+    simulationTimer->start(10);
+}
+
+void MainWindow::simulationStep()
+{
+    sd.step();
+
+    ui->driveView->setAngle_1(sd.currentAngle);
+
+    if(sd.targetReached)
+        simulationTimer->stop();
+}
+
+void MainWindow::on_input_maxAllowableCurrent_textChanged() {
+    sd.setMaxAllowableCurrent(ui->input_maxAllowableCurrent->text().toDouble());
+}
+
+void MainWindow::on_input_torqueConstant_textChanged(){
+    sd.setTorqueConstant(ui->input_torqueConstant->text().toDouble());
+}
+
+void MainWindow::on_input_viscousFriction_textChanged(){
+    sd.setViscousFriction(ui->input_viscousFriction->text().toDouble());
+}
+
+void MainWindow::on_input_maxSpeed_textChanged() {
+    sd.setMaxSpeed(ui->input_maxSpeed->text().toDouble());
 }

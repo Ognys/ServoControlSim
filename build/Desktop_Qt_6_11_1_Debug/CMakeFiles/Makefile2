@@ -80,8 +80,8 @@ clean: CMakeFiles/ServoControlSim_autogen.dir/clean
 # Target rules for target CMakeFiles/ServoControlSim.dir
 
 # All Build rule for target.
-CMakeFiles/ServoControlSim.dir/all: CMakeFiles/ServoControlSim_autogen_timestamp_deps.dir/all
 CMakeFiles/ServoControlSim.dir/all: CMakeFiles/ServoControlSim_autogen.dir/all
+CMakeFiles/ServoControlSim.dir/all: CMakeFiles/ServoControlSim_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ServoControlSim.dir/build.make CMakeFiles/ServoControlSim.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ServoControlSim.dir/build.make CMakeFiles/ServoControlSim.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/CMakeFiles --progress-num=1,2,3,4,5,6,7 "Built target ServoControlSim"

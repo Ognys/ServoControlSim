@@ -28,6 +28,8 @@ class Ui_MainWindow
 public:
     QWidget *centralwidget;
     QVBoxLayout *verticalLayout;
+    QHBoxLayout *horizontalLayout_7;
+    QVBoxLayout *verticalLayout_5;
     QVBoxLayout *verticalLayout_3;
     QHBoxLayout *horizontalLayout_3;
     QLabel *label;
@@ -44,8 +46,30 @@ public:
     QPushButton *btnRandomTarget;
     QLineEdit *targetPosition;
     QSpacerItem *horizontalSpacer_3;
+    QVBoxLayout *verticalLayout_4;
+    QHBoxLayout *horizontalLayout_8;
+    QHBoxLayout *horizontalLayout_9;
+    QLabel *label_3;
+    QLineEdit *input_maxAllowableCurrent;
+    QHBoxLayout *horizontalLayout_11;
+    QLabel *label_4;
+    QLineEdit *input_torqueConstant;
+    QHBoxLayout *horizontalLayout_12;
+    QLabel *label_5;
+    QLineEdit *input_viscousFriction;
+    QHBoxLayout *horizontalLayout_13;
+    QHBoxLayout *horizontalLayout_16;
+    QLabel *label_6;
+    QLineEdit *input_maxSpeed;
+    QHBoxLayout *horizontalLayout_15;
+    QLabel *label_7;
+    QLineEdit *input_dryFriction;
+    QHBoxLayout *horizontalLayout_14;
+    QLabel *label_8;
+    QLineEdit *input_dryFriction_2;
     QSpacerItem *verticalSpacer;
     DriveView *driveView;
+    QPushButton *start;
 
     void setupUi(QMainWindow *MainWindow)
     {
@@ -56,6 +80,10 @@ public:
         centralwidget->setObjectName("centralwidget");
         verticalLayout = new QVBoxLayout(centralwidget);
         verticalLayout->setObjectName("verticalLayout");
+        horizontalLayout_7 = new QHBoxLayout();
+        horizontalLayout_7->setObjectName("horizontalLayout_7");
+        verticalLayout_5 = new QVBoxLayout();
+        verticalLayout_5->setObjectName("verticalLayout_5");
         verticalLayout_3 = new QVBoxLayout();
         verticalLayout_3->setObjectName("verticalLayout_3");
         horizontalLayout_3 = new QHBoxLayout();
@@ -98,7 +126,7 @@ public:
         verticalLayout_3->addLayout(horizontalLayout_2);
 
 
-        verticalLayout->addLayout(verticalLayout_3);
+        verticalLayout_5->addLayout(verticalLayout_3);
 
         verticalLayout_2 = new QVBoxLayout();
         verticalLayout_2->setObjectName("verticalLayout_2");
@@ -141,7 +169,126 @@ public:
         verticalLayout_2->addLayout(horizontalLayout);
 
 
-        verticalLayout->addLayout(verticalLayout_2);
+        verticalLayout_5->addLayout(verticalLayout_2);
+
+
+        horizontalLayout_7->addLayout(verticalLayout_5);
+
+        verticalLayout_4 = new QVBoxLayout();
+        verticalLayout_4->setObjectName("verticalLayout_4");
+        horizontalLayout_8 = new QHBoxLayout();
+        horizontalLayout_8->setObjectName("horizontalLayout_8");
+        horizontalLayout_9 = new QHBoxLayout();
+        horizontalLayout_9->setObjectName("horizontalLayout_9");
+        label_3 = new QLabel(centralwidget);
+        label_3->setObjectName("label_3");
+
+        horizontalLayout_9->addWidget(label_3);
+
+        input_maxAllowableCurrent = new QLineEdit(centralwidget);
+        input_maxAllowableCurrent->setObjectName("input_maxAllowableCurrent");
+        QSizePolicy sizePolicy2(QSizePolicy::Policy::Expanding, QSizePolicy::Policy::Fixed);
+        sizePolicy2.setHorizontalStretch(0);
+        sizePolicy2.setVerticalStretch(0);
+        sizePolicy2.setHeightForWidth(input_maxAllowableCurrent->sizePolicy().hasHeightForWidth());
+        input_maxAllowableCurrent->setSizePolicy(sizePolicy2);
+        input_maxAllowableCurrent->setMinimumSize(QSize(0, 0));
+
+        horizontalLayout_9->addWidget(input_maxAllowableCurrent);
+
+
+        horizontalLayout_8->addLayout(horizontalLayout_9);
+
+        horizontalLayout_11 = new QHBoxLayout();
+        horizontalLayout_11->setObjectName("horizontalLayout_11");
+        label_4 = new QLabel(centralwidget);
+        label_4->setObjectName("label_4");
+
+        horizontalLayout_11->addWidget(label_4);
+
+        input_torqueConstant = new QLineEdit(centralwidget);
+        input_torqueConstant->setObjectName("input_torqueConstant");
+
+        horizontalLayout_11->addWidget(input_torqueConstant);
+
+
+        horizontalLayout_8->addLayout(horizontalLayout_11);
+
+        horizontalLayout_12 = new QHBoxLayout();
+        horizontalLayout_12->setObjectName("horizontalLayout_12");
+        label_5 = new QLabel(centralwidget);
+        label_5->setObjectName("label_5");
+
+        horizontalLayout_12->addWidget(label_5);
+
+        input_viscousFriction = new QLineEdit(centralwidget);
+        input_viscousFriction->setObjectName("input_viscousFriction");
+        sizePolicy.setHeightForWidth(input_viscousFriction->sizePolicy().hasHeightForWidth());
+        input_viscousFriction->setSizePolicy(sizePolicy);
+
+        horizontalLayout_12->addWidget(input_viscousFriction);
+
+
+        horizontalLayout_8->addLayout(horizontalLayout_12);
+
+
+        verticalLayout_4->addLayout(horizontalLayout_8);
+
+        horizontalLayout_13 = new QHBoxLayout();
+        horizontalLayout_13->setObjectName("horizontalLayout_13");
+        horizontalLayout_16 = new QHBoxLayout();
+        horizontalLayout_16->setObjectName("horizontalLayout_16");
+        label_6 = new QLabel(centralwidget);
+        label_6->setObjectName("label_6");
+
+        horizontalLayout_16->addWidget(label_6);
+
+        input_maxSpeed = new QLineEdit(centralwidget);
+        input_maxSpeed->setObjectName("input_maxSpeed");
+
+        horizontalLayout_16->addWidget(input_maxSpeed);
+
+
+        horizontalLayout_13->addLayout(horizontalLayout_16);
+
+        horizontalLayout_15 = new QHBoxLayout();
+        horizontalLayout_15->setObjectName("horizontalLayout_15");
+        label_7 = new QLabel(centralwidget);
+        label_7->setObjectName("label_7");
+
+        horizontalLayout_15->addWidget(label_7);
+
+        input_dryFriction = new QLineEdit(centralwidget);
+        input_dryFriction->setObjectName("input_dryFriction");
+
+        horizontalLayout_15->addWidget(input_dryFriction);
+
+
+        horizontalLayout_13->addLayout(horizontalLayout_15);
+
+        horizontalLayout_14 = new QHBoxLayout();
+        horizontalLayout_14->setObjectName("horizontalLayout_14");
+        label_8 = new QLabel(centralwidget);
+        label_8->setObjectName("label_8");
+
+        horizontalLayout_14->addWidget(label_8);
+
+        input_dryFriction_2 = new QLineEdit(centralwidget);
+        input_dryFriction_2->setObjectName("input_dryFriction_2");
+
+        horizontalLayout_14->addWidget(input_dryFriction_2);
+
+
+        horizontalLayout_13->addLayout(horizontalLayout_14);
+
+
+        verticalLayout_4->addLayout(horizontalLayout_13);
+
+
+        horizontalLayout_7->addLayout(verticalLayout_4);
+
+
+        verticalLayout->addLayout(horizontalLayout_7);
 
         verticalSpacer = new QSpacerItem(20, 40, QSizePolicy::Policy::Minimum, QSizePolicy::Policy::Expanding);
 
@@ -152,6 +299,11 @@ public:
         driveView->setMinimumSize(QSize(300, 300));
 
         verticalLayout->addWidget(driveView);
+
+        start = new QPushButton(centralwidget);
+        start->setObjectName("start");
+
+        verticalLayout->addWidget(start);
 
         MainWindow->setCentralWidget(centralwidget);
 
@@ -167,6 +319,15 @@ public:
         btnRandomCurrent->setText(QCoreApplication::translate("MainWindow", "\320\241\320\273\321\203\321\207\320\260\320\271\320\275\320\276", nullptr));
         label_2->setText(QCoreApplication::translate("MainWindow", "\320\226\320\265\320\273\320\260\320\265\320\274\320\276\320\265 \320\267\320\275\320\260\321\207\320\265\320\275\320\270\320\265:", nullptr));
         btnRandomTarget->setText(QCoreApplication::translate("MainWindow", "\320\241\320\273\321\203\321\207\320\260\320\271\320\275\320\276", nullptr));
+        label_3->setText(QCoreApplication::translate("MainWindow", "I<sub>max</sub>", nullptr));
+        input_maxAllowableCurrent->setText(QString());
+        label_4->setText(QCoreApplication::translate("MainWindow", "K<sub>t</sub>", nullptr));
+        input_torqueConstant->setText(QString());
+        label_5->setText(QCoreApplication::translate("MainWindow", "b", nullptr));
+        label_6->setText(QCoreApplication::translate("MainWindow", "w<sub>max</sub>", nullptr));
+        label_7->setText(QCoreApplication::translate("MainWindow", "M<sub>c</sub>", nullptr));
+        label_8->setText(QCoreApplication::translate("MainWindow", "J<sub>load</sub>", nullptr));
+        start->setText(QCoreApplication::translate("MainWindow", "statrt", nullptr));
     } // retranslateUi
 
 };
