@@ -320,30 +320,6 @@ servodrive.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ServoControlSim.dir/build.make CMakeFiles/ServoControlSim.dir/servodrive.cpp.s
 .PHONY : servodrive.cpp.s
 
-temp_servdrive.o: temp_servdrive.cpp.o
-.PHONY : temp_servdrive.o
-
-# target to build an object file
-temp_servdrive.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ServoControlSim.dir/build.make CMakeFiles/ServoControlSim.dir/temp_servdrive.cpp.o
-.PHONY : temp_servdrive.cpp.o
-
-temp_servdrive.i: temp_servdrive.cpp.i
-.PHONY : temp_servdrive.i
-
-# target to preprocess a source file
-temp_servdrive.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ServoControlSim.dir/build.make CMakeFiles/ServoControlSim.dir/temp_servdrive.cpp.i
-.PHONY : temp_servdrive.cpp.i
-
-temp_servdrive.s: temp_servdrive.cpp.s
-.PHONY : temp_servdrive.s
-
-# target to generate assembly for a file
-temp_servdrive.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ServoControlSim.dir/build.make CMakeFiles/ServoControlSim.dir/temp_servdrive.cpp.s
-.PHONY : temp_servdrive.cpp.s
-
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -374,9 +350,6 @@ help:
 	@echo "... servodrive.o"
 	@echo "... servodrive.i"
 	@echo "... servodrive.s"
-	@echo "... temp_servdrive.o"
-	@echo "... temp_servdrive.i"
-	@echo "... temp_servdrive.s"
 .PHONY : help
 
 

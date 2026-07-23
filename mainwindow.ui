@@ -233,7 +233,7 @@
             <item>
              <widget class="QLabel" name="label_6">
               <property name="text">
-               <string>w&lt;sub&gt;max&lt;/sub&gt;</string>
+               <string>ω&lt;sub&gt;max&lt;/sub&gt;</string>
               </property>
              </widget>
             </item>
@@ -266,7 +266,39 @@
              </widget>
             </item>
             <item>
-             <widget class="QLineEdit" name="input_dryFriction_2"/>
+             <widget class="QLineEdit" name="input_platformInertia"/>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_17">
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout_20">
+            <item>
+             <widget class="QLabel" name="label_9">
+              <property name="text">
+               <string>K&lt;sub&gt;p&lt;/sub&gt;</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="input_positionControl"/>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QLabel" name="label_11">
+            <property name="text">
+             <string>K&lt;sub&gt;d&lt;/sub&gt;</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout_19">
+            <item>
+             <widget class="QLineEdit" name="input_brakingCoefficient"/>
             </item>
            </layout>
           </item>

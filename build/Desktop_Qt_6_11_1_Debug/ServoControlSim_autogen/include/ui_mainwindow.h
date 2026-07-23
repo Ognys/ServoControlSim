@@ -66,7 +66,14 @@ public:
     QLineEdit *input_dryFriction;
     QHBoxLayout *horizontalLayout_14;
     QLabel *label_8;
-    QLineEdit *input_dryFriction_2;
+    QLineEdit *input_platformInertia;
+    QHBoxLayout *horizontalLayout_17;
+    QHBoxLayout *horizontalLayout_20;
+    QLabel *label_9;
+    QLineEdit *input_positionControl;
+    QLabel *label_11;
+    QHBoxLayout *horizontalLayout_19;
+    QLineEdit *input_brakingCoefficient;
     QSpacerItem *verticalSpacer;
     DriveView *driveView;
     QPushButton *start;
@@ -273,16 +280,51 @@ public:
 
         horizontalLayout_14->addWidget(label_8);
 
-        input_dryFriction_2 = new QLineEdit(centralwidget);
-        input_dryFriction_2->setObjectName("input_dryFriction_2");
+        input_platformInertia = new QLineEdit(centralwidget);
+        input_platformInertia->setObjectName("input_platformInertia");
 
-        horizontalLayout_14->addWidget(input_dryFriction_2);
+        horizontalLayout_14->addWidget(input_platformInertia);
 
 
         horizontalLayout_13->addLayout(horizontalLayout_14);
 
 
         verticalLayout_4->addLayout(horizontalLayout_13);
+
+        horizontalLayout_17 = new QHBoxLayout();
+        horizontalLayout_17->setObjectName("horizontalLayout_17");
+        horizontalLayout_20 = new QHBoxLayout();
+        horizontalLayout_20->setObjectName("horizontalLayout_20");
+        label_9 = new QLabel(centralwidget);
+        label_9->setObjectName("label_9");
+
+        horizontalLayout_20->addWidget(label_9);
+
+        input_positionControl = new QLineEdit(centralwidget);
+        input_positionControl->setObjectName("input_positionControl");
+
+        horizontalLayout_20->addWidget(input_positionControl);
+
+
+        horizontalLayout_17->addLayout(horizontalLayout_20);
+
+        label_11 = new QLabel(centralwidget);
+        label_11->setObjectName("label_11");
+
+        horizontalLayout_17->addWidget(label_11);
+
+        horizontalLayout_19 = new QHBoxLayout();
+        horizontalLayout_19->setObjectName("horizontalLayout_19");
+        input_brakingCoefficient = new QLineEdit(centralwidget);
+        input_brakingCoefficient->setObjectName("input_brakingCoefficient");
+
+        horizontalLayout_19->addWidget(input_brakingCoefficient);
+
+
+        horizontalLayout_17->addLayout(horizontalLayout_19);
+
+
+        verticalLayout_4->addLayout(horizontalLayout_17);
 
 
         horizontalLayout_7->addLayout(verticalLayout_4);
@@ -324,9 +366,11 @@ public:
         label_4->setText(QCoreApplication::translate("MainWindow", "K<sub>t</sub>", nullptr));
         input_torqueConstant->setText(QString());
         label_5->setText(QCoreApplication::translate("MainWindow", "b", nullptr));
-        label_6->setText(QCoreApplication::translate("MainWindow", "w<sub>max</sub>", nullptr));
+        label_6->setText(QCoreApplication::translate("MainWindow", "\317\211<sub>max</sub>", nullptr));
         label_7->setText(QCoreApplication::translate("MainWindow", "M<sub>c</sub>", nullptr));
         label_8->setText(QCoreApplication::translate("MainWindow", "J<sub>load</sub>", nullptr));
+        label_9->setText(QCoreApplication::translate("MainWindow", "K<sub>p</sub>", nullptr));
+        label_11->setText(QCoreApplication::translate("MainWindow", "K<sub>d</sub>", nullptr));
         start->setText(QCoreApplication::translate("MainWindow", "statrt", nullptr));
     } // retranslateUi
 

@@ -2022,9 +2022,6 @@ CMakeFiles/ServoControlSim.dir/servodrive.cpp.o: /home/zaharovya/project/ServoCo
   /usr/include/x86_64-linux-gnu/sys/types.h \
   /usr/lib/gcc/x86_64-linux-gnu/14/include/stddef.h
 
-CMakeFiles/ServoControlSim.dir/temp_servdrive.cpp.o: /home/zaharovya/project/ServoControlSim/temp_servdrive.cpp \
-  /usr/include/stdc-predef.h
-
 
 /home/zaharovya/project/ServoControlSim/servodrive.cpp:
 
@@ -2399,8 +2396,6 @@ ServoControlSim_autogen/include/ui_mainwindow.h:
 /home/zaharovya/Qt/6.11.1/gcc_64/include/QtCore/qscopeguard.h:
 
 /home/zaharovya/Qt/6.11.1/gcc_64/include/QtCore/qrefcount.h:
-
-/home/zaharovya/project/ServoControlSim/temp_servdrive.cpp:
 
 /home/zaharovya/Qt/6.11.1/gcc_64/include/QtWidgets/QLabel:
 

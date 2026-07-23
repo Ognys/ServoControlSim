@@ -40,5 +40,9 @@ private slots:
     void on_input_torqueConstant_textChanged();
     void on_input_viscousFriction_textChanged();
     void on_input_maxSpeed_textChanged();
+    void on_input_dryFriction_textChanged();
+    void on_input_platformInertia_textChanged();
+    void on_input_positionControl_textChanged();
+    void on_input_brakingCoefficient_textChanged();
 };
 #endif // MAINWINDOW_H

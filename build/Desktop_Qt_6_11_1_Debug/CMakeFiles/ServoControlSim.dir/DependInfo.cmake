@@ -13,7 +13,6 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/zaharovya/project/ServoControlSim/main.cpp" "CMakeFiles/ServoControlSim.dir/main.cpp.o" "gcc" "CMakeFiles/ServoControlSim.dir/main.cpp.o.d"
   "/home/zaharovya/project/ServoControlSim/mainwindow.cpp" "CMakeFiles/ServoControlSim.dir/mainwindow.cpp.o" "gcc" "CMakeFiles/ServoControlSim.dir/mainwindow.cpp.o.d"
   "/home/zaharovya/project/ServoControlSim/servodrive.cpp" "CMakeFiles/ServoControlSim.dir/servodrive.cpp.o" "gcc" "CMakeFiles/ServoControlSim.dir/servodrive.cpp.o.d"
-  "/home/zaharovya/project/ServoControlSim/temp_servdrive.cpp" "CMakeFiles/ServoControlSim.dir/temp_servdrive.cpp.o" "gcc" "CMakeFiles/ServoControlSim.dir/temp_servdrive.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

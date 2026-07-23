@@ -12,8 +12,6 @@ file(REMOVE_RECURSE
   "CMakeFiles/ServoControlSim.dir/mainwindow.cpp.o.d"
   "CMakeFiles/ServoControlSim.dir/servodrive.cpp.o"
   "CMakeFiles/ServoControlSim.dir/servodrive.cpp.o.d"
-  "CMakeFiles/ServoControlSim.dir/temp_servdrive.cpp.o"
-  "CMakeFiles/ServoControlSim.dir/temp_servdrive.cpp.o.d"
   "ServoControlSim"
   "ServoControlSim.pdb"
 )

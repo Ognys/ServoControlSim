@@ -91,3 +91,19 @@ void servodrive::setViscousFriction(double value) {
 void servodrive::setMaxSpeed(double value){
     maxSpeed = value * 3.14 / 180;
 }
+
+void servodrive::setDryFriction(double value) {
+    dryFriction = value;
+}
+
+void servodrive::setPlatformInertia(double value) {
+    platformInertia = value;
+}
+
+void servodrive::setPositionControl(double value) {
+    positionControl = value;
+}
+
+void servodrive::setBrakingCoefficient(double value) {
+    brakingCoefficient = value;
+}

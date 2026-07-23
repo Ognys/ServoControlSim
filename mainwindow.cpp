@@ -7,6 +7,8 @@
 #include "driveview.h"
 #include "servodrive.h"
 
+constexpr double pi = 3.141592653589793;
+
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
@@ -46,17 +48,24 @@ void MainWindow::on_btnRandomTarget_clicked() {
     ui->targetPosition->setText(QString::number(distribution(generator)));
 }
 
-void MainWindow::on_currentPosition_textChanged() {
-    sd.currentAngle = ui->currentPosition->text().toDouble();
-    ui->driveView->setAngle_1(ui->currentPosition->text().toDouble());
+
+void MainWindow::on_currentPosition_textChanged()
+{
+    double angleDegrees = ui->currentPosition->text().toDouble();
+
+    sd.currentAngle = angleDegrees * pi / 180.0;
+    ui->driveView->setAngle_1(angleDegrees);
 }
 
-void MainWindow::on_targetPosition_textChanged() {
-    sd.targetAngle = ui->targetPosition->text().toDouble();
-    ui->driveView->setAngle_2(ui->targetPosition->text().toDouble());
-}
+void MainWindow::on_targetPosition_textChanged()
+{
+    double angleDegrees = ui->targetPosition->text().toDouble();
 
+    sd.targetAngle = angleDegrees * pi / 180.0;
+    ui->driveView->setAngle_2(angleDegrees);
+}
 void MainWindow::on_start_clicked() {
+    sd.targetReached = false;
     simulationTimer->start(10);
 }
 
@@ -64,7 +73,7 @@ void MainWindow::simulationStep()
 {
     sd.step();
 
-    ui->driveView->setAngle_1(sd.currentAngle);
+    ui->driveView->setAngle_1(sd.currentAngle * 180.0 / pi);
 
     if(sd.targetReached)
         simulationTimer->stop();
@@ -84,4 +93,20 @@ void MainWindow::on_input_viscousFriction_textChanged(){
 
 void MainWindow::on_input_maxSpeed_textChanged() {
     sd.setMaxSpeed(ui->input_maxSpeed->text().toDouble());
+}
+
+void MainWindow::on_input_dryFriction_textChanged() {
+    sd.setDryFriction(ui->input_dryFriction->text().toDouble());
+}
+
+void MainWindow::on_input_platformInertia_textChanged() {
+    sd.setPlatformInertia(ui->input_platformInertia->text().toDouble());
+}
+
+void MainWindow::on_input_positionControl_textChanged() {
+    sd.setPositionControl(ui->input_positionControl->text().toDouble());
+}
+
+void MainWindow::on_input_brakingCoefficient_textChanged() {
+    sd.setBrakingCoefficient(ui->input_brakingCoefficient->text().toDouble());
 }
