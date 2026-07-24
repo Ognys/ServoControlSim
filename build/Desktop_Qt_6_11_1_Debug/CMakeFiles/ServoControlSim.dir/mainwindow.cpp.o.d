@@ -452,4 +452,5 @@ CMakeFiles/ServoControlSim.dir/mainwindow.cpp.o: \
  /home/zaharovya/Qt/6.11.1/gcc_64/include/QtWidgets/QWidget \
  /home/zaharovya/project/ServoControlSim/driveview.h \
  /home/zaharovya/Qt/6.11.1/gcc_64/include/QtWidgets/QWidget \
- /home/zaharovya/project/ServoControlSim/driveview.h
+ /home/zaharovya/project/ServoControlSim/driveview.h \
+ /home/zaharovya/project/ServoControlSim/servocontroller.h

@@ -10,6 +10,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/ServoControlSim.dir/main.cpp.o.d"
   "CMakeFiles/ServoControlSim.dir/mainwindow.cpp.o"
   "CMakeFiles/ServoControlSim.dir/mainwindow.cpp.o.d"
+  "CMakeFiles/ServoControlSim.dir/servocontroller.cpp.o"
+  "CMakeFiles/ServoControlSim.dir/servocontroller.cpp.o.d"
   "CMakeFiles/ServoControlSim.dir/servodrive.cpp.o"
   "CMakeFiles/ServoControlSim.dir/servodrive.cpp.o.d"
   "ServoControlSim"

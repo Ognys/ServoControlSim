@@ -296,6 +296,30 @@ mainwindow.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ServoControlSim.dir/build.make CMakeFiles/ServoControlSim.dir/mainwindow.cpp.s
 .PHONY : mainwindow.cpp.s
 
+servocontroller.o: servocontroller.cpp.o
+.PHONY : servocontroller.o
+
+# target to build an object file
+servocontroller.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ServoControlSim.dir/build.make CMakeFiles/ServoControlSim.dir/servocontroller.cpp.o
+.PHONY : servocontroller.cpp.o
+
+servocontroller.i: servocontroller.cpp.i
+.PHONY : servocontroller.i
+
+# target to preprocess a source file
+servocontroller.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ServoControlSim.dir/build.make CMakeFiles/ServoControlSim.dir/servocontroller.cpp.i
+.PHONY : servocontroller.cpp.i
+
+servocontroller.s: servocontroller.cpp.s
+.PHONY : servocontroller.s
+
+# target to generate assembly for a file
+servocontroller.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ServoControlSim.dir/build.make CMakeFiles/ServoControlSim.dir/servocontroller.cpp.s
+.PHONY : servocontroller.cpp.s
+
 servodrive.o: servodrive.cpp.o
 .PHONY : servodrive.o
 
@@ -347,6 +371,9 @@ help:
 	@echo "... mainwindow.o"
 	@echo "... mainwindow.i"
 	@echo "... mainwindow.s"
+	@echo "... servocontroller.o"
+	@echo "... servocontroller.i"
+	@echo "... servocontroller.s"
 	@echo "... servodrive.o"
 	@echo "... servodrive.i"
 	@echo "... servodrive.s"

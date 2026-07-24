@@ -1,54 +1,49 @@
 #include <cmath>
 
 #include "servodrive.h"
+#include "servocontroller.h"
 
 servodrive::servodrive() {
 }
 
 void servodrive::step() {
 
-        isCurrentAcceleration = true;
+    isCurrentAcceleration = true;
 
-        positionError = targetAngle - currentAngle;
+    positionError = servoController::calculatePositionError(currentAngle, targetAngle);
 
-        if(std::abs(positionError) < angleTolerance)
-            signError = 0;
-        else if(positionError < 0)
-            signError = -1;
-        else if(positionError > 0)
-            signError = 1;
+    currentTorque = servoController::calculateCurrentTorque(positionError, currentSpeed, dryFriction);
 
-        currentTorque = positionControl * positionError - brakingCoefficient * currentSpeed + dryFriction * signError;
-        if(currentTorque > maxTorque)
-            currentTorque = maxTorque;
-        else if(currentTorque < -maxTorque)
-            currentTorque = -maxTorque;
+    if(currentTorque > maxTorque)
+        currentTorque = maxTorque;
+    else if(currentTorque < -maxTorque)
+        currentTorque = -maxTorque;
 
-        if(std::abs(currentSpeed) < 0.001)
+    if(std::abs(currentSpeed) < 0.001)
+    {
+
+
+        if(std::abs(currentTorque) <= dryFriction)
         {
-
-
-            if(std::abs(currentTorque) <= dryFriction)
-            {
-                currentSpeed = 0;
-                currentAcceleration = 0;
-                signSpeed = 0;
-                isCurrentAcceleration = false;
-            }
-            else {
-                if(currentTorque > 0)
-                    signSpeed = 1;
-                else if(currentTorque < 0)
-                    signSpeed = -1;
-            }
+            currentSpeed = 0;
+            currentAcceleration = 0;
+            signSpeed = 0;
+            isCurrentAcceleration = false;
         }
-        else if(currentSpeed > 0)
-            signSpeed = 1;
-        else if(currentSpeed < 0)
-            signSpeed = -1;
+        else {
+            if(currentTorque > 0)
+                signSpeed = 1;
+            else if(currentTorque < 0)
+                signSpeed = -1;
+        }
+    }
+    else if(currentSpeed > 0)
+        signSpeed = 1;
+    else if(currentSpeed < 0)
+        signSpeed = -1;
 
 
-        totalFrictionTorque = viscousFriction * currentSpeed + dryFriction * signSpeed;
+    totalFrictionTorque = viscousFriction * currentSpeed + dryFriction * signSpeed;
 
         if(isCurrentAcceleration)
         {
@@ -57,9 +52,8 @@ void servodrive::step() {
                 currentAcceleration = maxAcceleration;
             else if(currentAcceleration < -maxAcceleration)
                 currentAcceleration = -maxAcceleration;
-
-
         }
+
         currentSpeed = currentSpeed + currentAcceleration * simulationStep;
         if(currentSpeed > maxSpeed)
             currentSpeed = maxSpeed;
@@ -69,8 +63,7 @@ void servodrive::step() {
         currentAngle += currentSpeed * simulationStep;
 
         positionError = targetAngle - currentAngle;
-        if(std::abs(positionError) < angleTolerance && std::abs(currentSpeed) < speedTolerance)
-            targetReached = true;
+        targetReached = std::abs(positionError) < servoController::getAngleTolerance() && std::abs(currentSpeed) < servoController::getSpeedTolerance();
 
 }
 
@@ -100,10 +93,6 @@ void servodrive::setPlatformInertia(double value) {
     platformInertia = value;
 }
 
-void servodrive::setPositionControl(double value) {
-    positionControl = value;
-}
-
-void servodrive::setBrakingCoefficient(double value) {
-    brakingCoefficient = value;
+double servodrive::getCurrentSpeed(){
+    return currentSpeed;
 }

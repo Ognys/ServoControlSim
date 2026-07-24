@@ -88,4 +88,5 @@ CMakeFiles/ServoControlSim.dir/servodrive.cpp.o: \
  /usr/include/c++/14/tr1/poly_hermite.tcc \
  /usr/include/c++/14/tr1/poly_laguerre.tcc \
  /usr/include/c++/14/tr1/riemann_zeta.tcc \
- /home/zaharovya/project/ServoControlSim/servodrive.h
+ /home/zaharovya/project/ServoControlSim/servodrive.h \
+ /home/zaharovya/project/ServoControlSim/servocontroller.h

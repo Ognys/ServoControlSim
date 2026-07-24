@@ -552,6 +552,12 @@
 			null
 		],
 		[
+			"/home/zaharovya/project/ServoControlSim/servocontroller.h",
+			"MU",
+			"EWIEGA46WW/moc_servocontroller.cpp",
+			null
+		],
+		[
 			"/home/zaharovya/project/ServoControlSim/servodrive.h",
 			"MU",
 			"EWIEGA46WW/moc_servodrive.cpp",
@@ -620,6 +626,11 @@
 		[ "/home/zaharovya/project/ServoControlSim/driveview.cpp", "MU", null ],
 		[ "/home/zaharovya/project/ServoControlSim/main.cpp", "MU", null ],
 		[ "/home/zaharovya/project/ServoControlSim/mainwindow.cpp", "MU", null ],
+		[
+			"/home/zaharovya/project/ServoControlSim/servocontroller.cpp",
+			"MU",
+			null
+		],
 		[ "/home/zaharovya/project/ServoControlSim/servodrive.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],

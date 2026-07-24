@@ -6,6 +6,7 @@
 #include "ui_mainwindow.h"
 #include "driveview.h"
 #include "servodrive.h"
+#include "servocontroller.h"
 
 constexpr double pi = 3.141592653589793;
 
@@ -74,6 +75,7 @@ void MainWindow::simulationStep()
     sd.step();
 
     ui->driveView->setAngle_1(sd.currentAngle * 180.0 / pi);
+    ui->label_currentSpeed->setText(QString::number(sd.getCurrentSpeed() * 180 / pi));
 
     if(sd.targetReached)
         simulationTimer->stop();
@@ -104,9 +106,9 @@ void MainWindow::on_input_platformInertia_textChanged() {
 }
 
 void MainWindow::on_input_positionControl_textChanged() {
-    sd.setPositionControl(ui->input_positionControl->text().toDouble());
+    servoController::setPositionControl(ui->input_positionControl->text().toDouble());
 }
 
 void MainWindow::on_input_brakingCoefficient_textChanged() {
-    sd.setBrakingCoefficient(ui->input_brakingCoefficient->text().toDouble());
+    servoController::setBrakingCoefficient(ui->input_brakingCoefficient->text().toDouble());
 }

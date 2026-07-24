@@ -536,6 +536,8 @@ ServoControlSim_autogen/timestamp: \
 	/home/zaharovya/project/ServoControlSim/main.cpp \
 	/home/zaharovya/project/ServoControlSim/mainwindow.cpp \
 	/home/zaharovya/project/ServoControlSim/mainwindow.h \
+	/home/zaharovya/project/ServoControlSim/servocontroller.cpp \
+	/home/zaharovya/project/ServoControlSim/servocontroller.h \
 	/home/zaharovya/project/ServoControlSim/servodrive.cpp \
 	/home/zaharovya/project/ServoControlSim/servodrive.h \
 	/usr/include/alloca.h \

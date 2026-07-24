@@ -1620,6 +1620,7 @@ CMakeFiles/ServoControlSim.dir/mainwindow.cpp.o
  /home/zaharovya/project/ServoControlSim/build/Desktop_Qt_6_11_1_Debug/ServoControlSim_autogen/include/ui_mainwindow.h
  /home/zaharovya/project/ServoControlSim/driveview.h
  /home/zaharovya/project/ServoControlSim/mainwindow.h
+ /home/zaharovya/project/ServoControlSim/servocontroller.h
  /home/zaharovya/project/ServoControlSim/servodrive.h
  /usr/include/alloca.h
  /usr/include/asm-generic/bitsperlong.h
@@ -1924,8 +1925,14 @@ CMakeFiles/ServoControlSim.dir/mainwindow.cpp.o
  /usr/lib/linux/uapi/x86/asm/posix_types_64.h
  /usr/lib/linux/uapi/x86/asm/types.h
 
+CMakeFiles/ServoControlSim.dir/servocontroller.cpp.o
+ /home/zaharovya/project/ServoControlSim/servocontroller.cpp
+ /home/zaharovya/project/ServoControlSim/servocontroller.h
+ /usr/include/stdc-predef.h
+
 CMakeFiles/ServoControlSim.dir/servodrive.cpp.o
  /home/zaharovya/project/ServoControlSim/servodrive.cpp
+ /home/zaharovya/project/ServoControlSim/servocontroller.h
  /home/zaharovya/project/ServoControlSim/servodrive.h
  /usr/include/alloca.h
  /usr/include/c++/14/bit

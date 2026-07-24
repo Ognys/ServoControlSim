@@ -1616,6 +1616,7 @@ CMakeFiles/ServoControlSim.dir/mainwindow.cpp.o: /home/zaharovya/project/ServoCo
   ServoControlSim_autogen/include/ui_mainwindow.h \
   /home/zaharovya/project/ServoControlSim/driveview.h \
   /home/zaharovya/project/ServoControlSim/mainwindow.h \
+  /home/zaharovya/project/ServoControlSim/servocontroller.h \
   /home/zaharovya/project/ServoControlSim/servodrive.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -1920,7 +1921,12 @@ CMakeFiles/ServoControlSim.dir/mainwindow.cpp.o: /home/zaharovya/project/ServoCo
   /usr/lib/linux/uapi/x86/asm/posix_types_64.h \
   /usr/lib/linux/uapi/x86/asm/types.h
 
+CMakeFiles/ServoControlSim.dir/servocontroller.cpp.o: /home/zaharovya/project/ServoControlSim/servocontroller.cpp \
+  /home/zaharovya/project/ServoControlSim/servocontroller.h \
+  /usr/include/stdc-predef.h
+
 CMakeFiles/ServoControlSim.dir/servodrive.cpp.o: /home/zaharovya/project/ServoControlSim/servodrive.cpp \
+  /home/zaharovya/project/ServoControlSim/servocontroller.h \
   /home/zaharovya/project/ServoControlSim/servodrive.h \
   /usr/include/alloca.h \
   /usr/include/c++/14/bit \
@@ -2031,6 +2037,8 @@ CMakeFiles/ServoControlSim.dir/servodrive.cpp.o: /home/zaharovya/project/ServoCo
 
 /usr/include/c++/14/bits/random.h:
 
+/home/zaharovya/project/ServoControlSim/servocontroller.h:
+
 ServoControlSim_autogen/include/ui_mainwindow.h:
 
 /home/zaharovya/Qt/6.11.1/gcc_64/include/QtWidgets/qpushbutton.h:
@@ -2062,6 +2070,8 @@ ServoControlSim_autogen/include/ui_mainwindow.h:
 /home/zaharovya/Qt/6.11.1/gcc_64/include/QtWidgets/qapplication.h:
 
 /home/zaharovya/Qt/6.11.1/gcc_64/include/QtGui/qinputmethod.h:
+
+/home/zaharovya/project/ServoControlSim/servocontroller.cpp:
 
 /home/zaharovya/Qt/6.11.1/gcc_64/include/QtCore/qeventloop.h:
 

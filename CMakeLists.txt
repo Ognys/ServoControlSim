@@ -14,6 +14,7 @@ qt_add_executable(ServoControlSim
     driveview.h
     driveview.cpp
     servodrive.h servodrive.cpp
+    servocontroller.h servocontroller.cpp
 
 )
 

@@ -75,6 +75,9 @@ public:
     QHBoxLayout *horizontalLayout_19;
     QLineEdit *input_brakingCoefficient;
     QSpacerItem *verticalSpacer;
+    QHBoxLayout *horizontalLayout_21;
+    QLabel *label_10;
+    QLabel *label_currentSpeed;
     DriveView *driveView;
     QPushButton *start;
 
@@ -336,6 +339,21 @@ public:
 
         verticalLayout->addItem(verticalSpacer);
 
+        horizontalLayout_21 = new QHBoxLayout();
+        horizontalLayout_21->setObjectName("horizontalLayout_21");
+        label_10 = new QLabel(centralwidget);
+        label_10->setObjectName("label_10");
+
+        horizontalLayout_21->addWidget(label_10);
+
+        label_currentSpeed = new QLabel(centralwidget);
+        label_currentSpeed->setObjectName("label_currentSpeed");
+
+        horizontalLayout_21->addWidget(label_currentSpeed);
+
+
+        verticalLayout->addLayout(horizontalLayout_21);
+
         driveView = new DriveView(centralwidget);
         driveView->setObjectName("driveView");
         driveView->setMinimumSize(QSize(300, 300));
@@ -371,6 +389,8 @@ public:
         label_8->setText(QCoreApplication::translate("MainWindow", "J<sub>load</sub>", nullptr));
         label_9->setText(QCoreApplication::translate("MainWindow", "K<sub>p</sub>", nullptr));
         label_11->setText(QCoreApplication::translate("MainWindow", "K<sub>d</sub>", nullptr));
+        label_10->setText(QCoreApplication::translate("MainWindow", "\320\241\320\272\320\276\321\200\320\276\321\201\321\202\321\214:", nullptr));
+        label_currentSpeed->setText(QCoreApplication::translate("MainWindow", "0\302\260", nullptr));
         start->setText(QCoreApplication::translate("MainWindow", "statrt", nullptr));
     } // retranslateUi
 
